@@ -1,0 +1,17 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 100  # Hz
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    gripper_controller:
+      type: position_controllers/JointGroupPositionController
+
+# --- AYIRDIK ---
+# Gripper Controller parametrelerini kendi başlığına aldık
+gripper_controller:
+  ros__parameters:
+    joints:
+      - right_finger_joint
+      - left_finger_joint
